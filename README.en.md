@@ -1,12 +1,12 @@
 # CrunchLog: complete user guide (Windows, macOS and Linux)
 
-[![CrunchLog: local meetings](guia/assets/banner-en.jpg)](https://inematds.github.io/crunchlog/guia/en/)
+[![CrunchLog: local meetings](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/
 
-**🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
+**ðŸ‡§ðŸ‡· [PortuguÃªs](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [EspaÃ±ol](README.es.md)**
 
-## 📖 User guide
+## ðŸ“– User guide
 
-Complete guide (landing + step by step): **https://inematds.github.io/crunchlog/guia/en/**
+Complete guide (landing + step by step): **https://linnoff88-dev.github.io/
 
 **CrunchLog** records meetings and generates Markdown notes **without leaving your machine**. You press a key when the call starts and again when it ends. A few seconds later a note appears with every line attributed to a speaker ("Me" is you, "Speaker 2", "Speaker 3"... are the others). No bot joins the call, and you need no account and no API key.
 
@@ -50,7 +50,7 @@ Complete guide (landing + step by step): **https://inematds.github.io/crunchlog/
 | **Two tracks, no driver** | Records what comes out of the speakers (the "far" track: Zoom, Meet, YouTube) separately from the microphone (the "mic" track). That way it knows which words are yours. No VoiceMeeter or BlackHole needed. | stable |
 | **One key** | `crunchlog toggle` starts and stops. You can bind it to a shortcut, to a Stream Deck or to the dashboard. | stable |
 | **Markdown note** | In the notes folder (works well with Obsidian), with every line attributed and timed `[mm:ss]`. | stable |
-| **Local transcription** | Parakeet TDT 0.6B v2 (NVIDIA, int8, ONNX) on the CPU. Measured here: **27.6× real time** (a 1 h call in ~2 min). | stable |
+| **Local transcription** | Parakeet TDT 0.6B v2 (NVIDIA, int8, ONNX) on the CPU. Measured here: **27.6Ã— real time** (a 1 h call in ~2 min). | stable |
 | **Speaker separation** | pyannote segmentation 3.0 + TitaNet (sherpa-onnx) on the "far" track. | stable |
 | **Summary and action items** | Through your **Claude Code** or **Codex** login (subscription, no paid API). | experimental |
 | **Ask the meeting** (`ask`) | Answers cite `[mm:ss Speaker]`. | experimental |
@@ -65,18 +65,18 @@ Limits of this version: **English only**, the first setup downloads **~700 MB** 
 
 ```
  key / dashboard / MCP
-          │
-          ▼
-  ┌──────────────── recording (Windows: WASAPI · macOS: CoreAudio · Linux: our pw-record) ────┐
-  │  far.wav  ← what you hear          mic.wav ← what you say          meta.json (clock)      │
-  └──────────────────────────────── = 1 "bundle" (one folder per meeting) ───────────────────┘
-          │
-          ▼  crunchlog process  (all local, CPU)
-  VAD (silero) → ASR (Parakeet) per track → "gate" removes from the mic the sound that leaked from the speakers
-          → speaker separation on the far track → turns (turns.json) → cleanup ("um", "uh", glossary)
-          │
-          ├──► Markdown note in the notes folder  (~/CrunchLog/notes/YYYY-MM-DD-HHMM-slug.md)
-          └──► optional: summary / ask via `claude -p` or `codex` (your subscription)
+          â”‚
+          â–¼
+  â”Œâ”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ recording (Windows: WASAPI Â· macOS: CoreAudio Â· Linux: our pw-record) â”€â”€â”€â”€â”
+  â”‚  far.wav  â† what you hear          mic.wav â† what you say          meta.json (clock)      â”‚
+  â””â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ = 1 "bundle" (one folder per meeting) â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”˜
+          â”‚
+          â–¼  crunchlog process  (all local, CPU)
+  VAD (silero) â†’ ASR (Parakeet) per track â†’ "gate" removes from the mic the sound that leaked from the speakers
+          â†’ speaker separation on the far track â†’ turns (turns.json) â†’ cleanup ("um", "uh", glossary)
+          â”‚
+          â”œâ”€â”€â–º Markdown note in the notes folder  (~/CrunchLog/notes/YYYY-MM-DD-HHMM-slug.md)
+          â””â”€â”€â–º optional: summary / ask via `claude -p` or `codex` (your subscription)
 ```
 
 The "two-track trick": since the microphone is recorded separately, everything that comes from it is **you** ("Me"). The AI separation only has to tell apart the people on the other end. If the speakers leak into the microphone, the *gate* compares the tracks and drops from the mic the words that were echo (in the demo, 262 of 396 words were dropped, which was exactly the simulated echo).
@@ -127,11 +127,11 @@ curl -LsSf https://astral.sh/uv/install.sh | sh
 
 ## 5. Install on Linux (tested)
 
-CrunchLog 2.0.0a1 does not record on Linux (`crunchlog devices` → *no recorder backend for this platform*), but **everything else runs**: transcription, speaker separation, note, summary, ask, export, prep, dashboard and MCP. We tested on **Ubuntu, ARM64 (aarch64), PipeWire**, and the dependencies installed without any patch. To close the two gaps (recording and demo), this repo ships [`linux/`](linux/):
+CrunchLog 2.0.0a1 does not record on Linux (`crunchlog devices` â†’ *no recorder backend for this platform*), but **everything else runs**: transcription, speaker separation, note, summary, ask, export, prep, dashboard and MCP. We tested on **Ubuntu, ARM64 (aarch64), PipeWire**, and the dependencies installed without any patch. To close the two gaps (recording and demo), this repo ships [`linux/`](linux/):
 
 | File | What for |
 |---|---|
-| `linux/recorder_linux.py` | Two-track recorder with `pw-record`: default output monitor → `far.wav`, default input → `mic.wav`, `meta.json` in the official contract (`bundle_version: 2`). On `stop`, it calls the official pipeline. |
+| `linux/recorder_linux.py` | Two-track recorder with `pw-record`: default output monitor â†’ `far.wav`, default input â†’ `mic.wav`, `meta.json` in the official contract (`bundle_version: 2`). On `stop`, it calls the official pipeline. |
 | `linux/demo_linux.py` | The same `crunchlog demo` (same script, same assembly, same pipeline), only swapping the system voice for **Piper**. Does not change CrunchLog's code. |
 | `linux/crunchlog-linux` | Shortcut: `demo`, `start`, `stop`, `toggle`, `status`, `devices`. |
 | `linux/instalar-extras-linux.sh` | Installs Piper + 3 English voices (~190 MB) and puts `crunchlog-linux` in `~/.local/bin`. |
@@ -147,7 +147,7 @@ crunchlog --version          # crunchlog 2.0.0a1 (build 1daf268 of 2026-10-04)
 crunchlog setup --yes --provider none      # downloads the ~700 MB of models
 
 # 3. Extras from this repo
-git clone https://github.com/inematds/crunchlog && bash crunchlog/linux/instalar-extras-linux.sh
+git clone https://github.com/linnoff88-dev/crunchlog && bash crunchlog/linux/instalar-extras-linux.sh
 
 # 4. Check
 crunchlog doctor
@@ -210,7 +210,7 @@ crunchlog status                 # idle / recording
 ```
 
 **Binding it to a key:**
-- **Windows:** PowerToys Keyboard Manager or AutoHotkey running `crunchlogw toggle` (`crunchlogw` doesn't open a console window). Stream Deck: "System: Open" action → `crunchlog.exe toggle`.
+- **Windows:** PowerToys Keyboard Manager or AutoHotkey running `crunchlogw toggle` (`crunchlogw` doesn't open a console window). Stream Deck: "System: Open" action â†’ `crunchlog.exe toggle`.
 - **macOS:** Shortcuts app shortcut with "Run Shell Script" `crunchlog toggle`, or Raycast / Hammerspoon.
 - **Linux:** custom GNOME/KDE shortcut pointing to `~/.local/bin/crunchlog-linux toggle`.
 - **Tray with global hotkey** (Windows/macOS): install with `".[mcp,tray]"` and run `crunchlog tray --hotkey ...`.
@@ -235,7 +235,7 @@ diarization_model: sherpa-onnx:pyannote-segmentation-3.0+nemo_en_titanet_small
 
 # Meeting 2026-10-05 16:42
 
-## Summary            ← only with the claude/codex provider
+## Summary            â† only with the claude/codex provider
 ## Decisions
 - The beta starts on November 12 with 200 testers and opens to everyone else two weeks later.
 ## Action items
@@ -298,7 +298,7 @@ On each browser's first visit, use the link with `?t=...` that it prints (it is 
 |---|---|
 | **Overview** | Record/Stop button, meters for both tracks, title, number of speakers, latest recordings, disk and models |
 | **Recordings** | Recordings archive, filters (unprocessed, with problems), calendar |
-| **Recording** | Waveform of both tracks, who speaks when, player (1×–2×), clickable transcript, speaker renaming, summary, export, "Process again" |
+| **Recording** | Waveform of both tracks, who speaks when, player (1Ã—â€“2Ã—), clickable transcript, speaker renaming, summary, export, "Process again" |
 | **Notes** | All the notes in the folder |
 | **Prompts** | Summary templates; which one is in use |
 | **Settings** | Folders, devices, transcription, speaker labels, cleanup, summary (Opus medium through the subscription), ask, live, notifications |
@@ -365,7 +365,7 @@ api_key = "..."     # your key; never share it
 | `setup [--yes] [--notes P] [--far N] [--mic N] [--provider X]` | First setup + models |
 | `doctor [--skip-benchmark] [--json]` | Full check (exit 0 = ok) |
 | `init-config` / `config-path` | Default config / where it is |
-| `demo [--no-process] [--voices A,B,C]` | Invented meeting → note |
+| `demo [--no-process] [--voices A,B,C]` | Invented meeting â†’ note |
 | `dashboard [--port N] [--no-browser]` | Local web panel |
 | `mcp` | MCP server (stdio) |
 | `ask <recording\|latest> "question" [--follow-up]` | Ask the meeting |
@@ -463,6 +463,6 @@ The macOS problems are detailed in `docs/mac-helper.md` inside the zip, and the 
 
 ## License
 
-**CrunchLog** is © 2026 Christian Landsteiner, under the **CrunchLog Evaluation Licence**. It allows you to download, install and use it on your own machines for personal use and evaluation, and to read and modify the code for that purpose. It **forbids** redistributing it (including in a public repository), selling it or offering it as a service, and removing the credit to Jack Roberts' Claude OS. For that reason this repository does **not** contain the zip, the code or the author's videos. Contact for other uses: the e-mail in the `LICENSE` inside the zip.
+**CrunchLog** is Â© 2026 Christian Landsteiner, under the **CrunchLog Evaluation Licence**. It allows you to download, install and use it on your own machines for personal use and evaluation, and to read and modify the code for that purpose. It **forbids** redistributing it (including in a public repository), selling it or offering it as a service, and removing the credit to Jack Roberts' Claude OS. For that reason this repository does **not** contain the zip, the code or the author's videos. Contact for other uses: the e-mail in the `LICENSE` inside the zip.
 
-The content of this repository (this guide, the guide in `guia/` and the scripts in `linux/`) is by INEMA. The scripts in `linux/` only work with a CrunchLog that you downloaded and installed yourself.
+The content of this repository (this guide, the guide in `guia/` and the scripts in `linux/`) is by ARCKHÉ. The scripts in `linux/` only work with a CrunchLog that you downloaded and installed yourself.

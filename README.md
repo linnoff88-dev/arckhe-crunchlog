@@ -1,4 +1,4 @@
-﻿# CrunchLog: guia completo de uso (Windows, macOS e Linux)
+# CrunchLog: guia completo de uso (Windows, macOS e Linux)
 
 <div align="center">
   <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
@@ -6,13 +6,13 @@
 </div>
 
 
-[![CrunchLog: reuniÃµes locais](guia/assets/banner.jpg)](https://inematds.github.io/crunchlog/guia/)
+[![CrunchLog: reuniÃµes locais](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/
 
 **ðŸ‡§ðŸ‡· [PortuguÃªs](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [EspaÃ±ol](README.es.md)**
 
 ## ðŸ“– Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/crunchlog/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/
 
 **CrunchLog** grava reuniÃµes e gera notas em Markdown **sem sair da sua mÃ¡quina**. VocÃª aperta uma tecla quando a call comeÃ§a e de novo quando termina. Alguns segundos depois cai uma nota com cada fala marcada por pessoa ("Me" Ã© vocÃª, "Speaker 2", "Speaker 3"... sÃ£o os outros). NÃ£o entra bot na call, nÃ£o precisa de conta nem de chave de API.
 
@@ -153,7 +153,7 @@ crunchlog --version          # crunchlog 2.0.0a1 (build 1daf268 of 2026-10-04)
 crunchlog setup --yes --provider none      # baixa os ~700 MB de modelos
 
 # 3. Extras deste repo
-git clone https://github.com/inematds/crunchlog && bash crunchlog/linux/instalar-extras-linux.sh
+git clone https://github.com/linnoff88-dev/crunchlog && bash crunchlog/linux/instalar-extras-linux.sh
 
 # 4. Conferir
 crunchlog doctor
@@ -471,7 +471,7 @@ Os problemas de macOS estÃ£o detalhados em `docs/mac-helper.md` dentro do zip,
 
 O **CrunchLog** Ã© Â© 2026 Christian Landsteiner, sob a **CrunchLog Evaluation Licence**. Ela permite baixar, instalar e usar nas suas mÃ¡quinas para uso pessoal e avaliaÃ§Ã£o, alÃ©m de ler e modificar o cÃ³digo para isso. Ela **proÃ­be** redistribuir (inclusive em repositÃ³rio pÃºblico), vender ou oferecer como serviÃ§o, e remover o crÃ©dito ao Claude OS de Jack Roberts. Por isso este repositÃ³rio **nÃ£o** contÃ©m o zip, o cÃ³digo nem os vÃ­deos do autor. Contato para outros usos: o e-mail que estÃ¡ no `LICENSE` dentro do zip.
 
-O conteÃºdo deste repositÃ³rio (este guia, o guia em `guia/` e os scripts em `linux/`) Ã© do INEMA. Os scripts de `linux/` sÃ³ funcionam com um CrunchLog que vocÃª mesmo baixou e instalou.
+O conteÃºdo deste repositÃ³rio (este guia, o guia em `guia/` e os scripts em `linux/`) Ã© do ARCKHÉ. Os scripts de `linux/` sÃ³ funcionam com um CrunchLog que vocÃª mesmo baixou e instalou.
 
 ---
 
