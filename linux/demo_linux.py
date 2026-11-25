@@ -1,8 +1,8 @@
-"""crunchlog demo no Linux: a mesma reunião inventada do `crunchlog demo`, falada pelo Piper.
+"""crunchlog demo no Linux: a mesma reuniêo inventada do `crunchlog demo`, falada pelo Piper.
 
 O `crunchlog demo` oficial só fala com a voz do sistema no Windows (System.Speech) e no macOS
 (`say`). Aqui trocamos só o motor de voz: o roteiro, a montagem das duas faixas (far.wav e
-mic.wav), o processamento e a nota são os do próprio CrunchLog. O código do CrunchLog não é
+mic.wav), o processamento e a nota sêo os do próprio CrunchLog. O código do CrunchLog nêo é
 alterado; o `run` do módulo de demo recebe um `tts_factory` diferente antes de a CLI montar
 os comandos.
 
@@ -10,8 +10,8 @@ Uso (com o python do ambiente do CrunchLog):
     "$(uv tool dir)/crunchlog/bin/python" linux/demo_linux.py [opções do crunchlog demo]
 
 Variáveis:
-    PIPER_BIN          executável do Piper (padrão: `piper` no PATH)
-    PIPER_VOICES_DIR   pasta com os .onnx das vozes (padrão: ~/.cache/crunchlog/piper-voices)
+    PIPER_BIN          executável do Piper (padrêo: `piper` no PATH)
+    PIPER_VOICES_DIR   pasta com os .onnx das vozes (padrêo: ~/.cache/crunchlog/piper-voices)
 """
 
 from __future__ import annotations

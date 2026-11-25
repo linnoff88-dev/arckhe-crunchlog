@@ -6,7 +6,7 @@ here="$(cd "$(dirname "$(readlink -f "$0")")" && pwd)"
 voices="${PIPER_VOICES_DIR:-$HOME/.cache/crunchlog/piper-voices}"
 
 command -v crunchlog >/dev/null || { echo "error: instale o CrunchLog primeiro" >&2; exit 1; }
-command -v pw-record >/dev/null || echo "aviso: pw-record não encontrado (pacote pipewire-bin); gravar não vai funcionar" >&2
+command -v pw-record >/dev/null || echo "aviso: pw-record nêo encontrado (pacote pipewire-bin); gravar nêo vai funcionar" >&2
 
 command -v piper >/dev/null || uv tool install piper-tts
 mkdir -p "$voices"

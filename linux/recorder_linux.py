@@ -1,7 +1,7 @@
 """Gravador de duas faixas para Linux (PipeWire) que entrega um bundle no formato do CrunchLog.
 
 O CrunchLog 2.0.0a1 só grava no Windows (WASAPI) e no macOS (CoreAudio). No Linux, o
-processamento (ASR, separação de falantes, nota, MCP, dashboard) funciona; falta o gravador.
+processamento (ASR, separaçêo de falantes, nota, MCP, dashboard) funciona; falta o gravador.
 Este script preenche essa lacuna com o `pw-record` do PipeWire:
 
     far.wav  <- monitor da saída de som (o que você OUVE: Zoom, Meet, YouTube...)
@@ -16,7 +16,7 @@ Uso (com o python do ambiente do CrunchLog):
     $PY linux/recorder_linux.py stop
     $PY linux/recorder_linux.py toggle      # para um atalho de teclado
     $PY linux/recorder_linux.py status
-    $PY linux/recorder_linux.py devices     # saída/entrada padrão que serão gravadas
+    $PY linux/recorder_linux.py devices     # saída/entrada padrêo que serêo gravadas
 
 Variáveis: CRUNCHLOG_FAR_TARGET / CRUNCHLOG_MIC_TARGET para escolher outro node.name do PipeWire
 (lista: `wpctl status`, nomes: `wpctl inspect <id> | grep node.name`).
@@ -47,7 +47,7 @@ def node_name(selector: str) -> str:
     for line in out.splitlines():
         if "node.name" in line:
             return line.split("=", 1)[1].strip().strip('"')
-    raise SystemExit(f"error: não achei node.name para {selector}")
+    raise SystemExit(f"error: nêo achei node.name para {selector}")
 
 
 def targets() -> tuple[str, str]:
@@ -100,7 +100,7 @@ def start(slug: str | None, speakers: int | None) -> int:
             if p.poll() is None:
                 p.send_signal(signal.SIGINT)
         err = "; ".join((procs[n].stderr.read() or b"").decode(errors="replace").strip() for n in dead)
-        print(f"error: pw-record não iniciou ({', '.join(dead)}): {err}", file=sys.stderr)
+        print(f"error: pw-record nêo iniciou ({', '.join(dead)}): {err}", file=sys.stderr)
         return 1
     STATE.parent.mkdir(parents=True, exist_ok=True)
     STATE.write_text(json.dumps({"bundle": str(bundle_dir), "slug": slug, "speakers": speakers,

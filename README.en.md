@@ -2,7 +2,7 @@
 
 [![CrunchLog: local meetings](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/
 
-**ðŸ‡§ðŸ‡· [PortuguÃªs](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [EspaÃ±ol](README.es.md)**
+**ðŸ‡§ðŸ‡· [Português](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [Espaê±ol](README.es.md)**
 
 ## ðŸ“– User guide
 
@@ -50,7 +50,7 @@ Complete guide (landing + step by step): **https://linnoff88-dev.github.io/
 | **Two tracks, no driver** | Records what comes out of the speakers (the "far" track: Zoom, Meet, YouTube) separately from the microphone (the "mic" track). That way it knows which words are yours. No VoiceMeeter or BlackHole needed. | stable |
 | **One key** | `crunchlog toggle` starts and stops. You can bind it to a shortcut, to a Stream Deck or to the dashboard. | stable |
 | **Markdown note** | In the notes folder (works well with Obsidian), with every line attributed and timed `[mm:ss]`. | stable |
-| **Local transcription** | Parakeet TDT 0.6B v2 (NVIDIA, int8, ONNX) on the CPU. Measured here: **27.6Ã— real time** (a 1 h call in ~2 min). | stable |
+| **Local transcription** | Parakeet TDT 0.6B v2 (NVIDIA, int8, ONNX) on the CPU. Measured here: **27.6ê— real time** (a 1 h call in ~2 min). | stable |
 | **Speaker separation** | pyannote segmentation 3.0 + TitaNet (sherpa-onnx) on the "far" track. | stable |
 | **Summary and action items** | Through your **Claude Code** or **Codex** login (subscription, no paid API). | experimental |
 | **Ask the meeting** (`ask`) | Answers cite `[mm:ss Speaker]`. | experimental |
@@ -298,7 +298,7 @@ On each browser's first visit, use the link with `?t=...` that it prints (it is 
 |---|---|
 | **Overview** | Record/Stop button, meters for both tracks, title, number of speakers, latest recordings, disk and models |
 | **Recordings** | Recordings archive, filters (unprocessed, with problems), calendar |
-| **Recording** | Waveform of both tracks, who speaks when, player (1Ã—â€“2Ã—), clickable transcript, speaker renaming, summary, export, "Process again" |
+| **Recording** | Waveform of both tracks, who speaks when, player (1ê—â€“2ê—), clickable transcript, speaker renaming, summary, export, "Process again" |
 | **Notes** | All the notes in the folder |
 | **Prompts** | Summary templates; which one is in use |
 | **Settings** | Folders, devices, transcription, speaker labels, cleanup, summary (Opus medium through the subscription), ask, live, notifications |
