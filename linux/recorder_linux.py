@@ -11,7 +11,7 @@ Ambas em 16 kHz mono PCM16, com `meta.json` no contrato `bundle_version: 2`. No 
 pipeline oficial (`crunchlog process <bundle>`) e imprime `note: <caminho>`.
 
 Uso (com o python do ambiente do CrunchLog):
-    PY="$(uv tool dir)/crunchlog/bin/python"
+    PY="$(uv tool dir)/arckhe-crunchlog/bin/python"
     $PY linux/recorder_linux.py start [--slug cliente-x] [--speakers N]
     $PY linux/recorder_linux.py stop
     $PY linux/recorder_linux.py toggle      # para um atalho de teclado

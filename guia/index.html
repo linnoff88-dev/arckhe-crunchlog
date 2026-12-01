@@ -243,7 +243,7 @@
 
   <div class="step"><div class="b">7</div><div>
     <h3>Resumo e perguntas com Claude ou Codex</h3>
-    <p>No <code>~/.config/crunchlog/config.toml</code>, mude o provedor. O CrunchLog chama <code>claude -p</code> (ou <code>codex</code>) com ferramentas e MCP desligados, e isso sai da sua assinatura. Medido: resumo do demo em 10,3 s.</p>
+    <p>No <code>~/.config/arckhe-crunchlog/config.toml</code>, mude o provedor. O CrunchLog chama <code>claude -p</code> (ou <code>codex</code>) com ferramentas e MCP desligados, e isso sai da sua assinatura. Medido: resumo do demo em 10,3 s.</p>
 <pre><span class="c"># config.toml</span>
 [summary]
 provider = <span class="s">"claude"</span>        <span class="c"># none | claude | codex | auto</span>
@@ -311,7 +311,7 @@ api_key = <span class="s">"..."</span>     <span class="c"># sua chave</span></p
 
 <span class="c"># 2. extras deste repositêÂ³rio: Piper + 3 vozes (~190 MB) + crunchlog-linux em ~/.local/bin</span>
 <span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/crunchlog</span>
-<span class="k">bash</span> crunchlog/linux/instalar-extras-linux.sh
+<span class="k">bash</span> arckhe-crunchlog/linux/instalar-extras-linux.sh
 
 <span class="c"># 3. usar</span>
 <span class="k">crunchlog-linux demo</span>
@@ -342,7 +342,7 @@ CRUNCHLOG_FAR_TARGET=&lt;sink&gt; CRUNCHLOG_MIC_TARGET=&lt;source&gt; <span clas
   <div class="phase"><div class="tag">macOS</div><div class="d"><strong>Faixa far muda</strong><span>Falta a permissêÂ£o "GravaêÂ§êÂ£o de Tela e êÂudio do Sistema" para crunchlog-audio. Conceda e grave de novo. Se o Gatekeeper bloquear o helper, rode xattr -cr . sêÂ³ na pasta do zip.</span></div></div>
   <div class="phase"><div class="tag">Windows</div><div class="d"><strong>Processar falha, gravar funciona</strong><span>O doctor mostra "bundled onnxruntime missing". Rode uv tool install --python 3.12 --reinstall ".[mcp]" na pasta do zip, com o tray e o dashboard fechados (senêÂ£o dêÂ¡ Access is denied).</span></div></div>
   <div class="phase"><div class="tag">Falantes</div><div class="d"><strong>Duas pessoas viraram uma</strong><span>Reprocesse informando o total: crunchlog process &lt;pasta&gt; --speakers N (N conta vocêÂª).</span></div></div>
-  <div class="phase"><div class="tag">Nomes</div><div class="d"><strong>Nome errado sempre do mesmo jeito</strong><span>Use o glossêÂ¡rio ~/.config/crunchlog/glossary.txt, uma linha "errado =&gt; certo". No demo, "Quillory" saiu "Quillery".</span></div></div>
+  <div class="phase"><div class="tag">Nomes</div><div class="d"><strong>Nome errado sempre do mesmo jeito</strong><span>Use o glossêÂ¡rio ~/.config/arckhe-crunchlog/glossary.txt, uma linha "errado =&gt; certo". No demo, "Quillory" saiu "Quillery".</span></div></div>
   <div class="phase"><div class="tag">Linux</div><div class="d"><strong>Far ou mic vazio</strong><span>Rode crunchlog-linux devices. Se o som sai por outra placa, use CRUNCHLOG_FAR_TARGET. Numa sessêÂ£o remota (RDP) a entrada nêÂ£o tem microfone; use uma entrada real com CRUNCHLOG_MIC_TARGET.</span></div></div>
   <div class="phase"><div class="tag">Atualizar</div><div class="d"><strong>Nova versêÂ£o</strong><span>Baixe o zip novo na pasta Downloads e clique em Update CrunchLog (bandeja) ou Update now (Doctor), ou rode crunchlog update. Config, gravaêÂ§êÂµes e notas ficam. Desinstalar: uv tool uninstall crunchlog.</span></div></div>
 </div></section>

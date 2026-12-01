@@ -147,7 +147,7 @@ crunchlog --version          # crunchlog 2.0.0a1 (build 1daf268 of 2026-10-04)
 crunchlog setup --yes --provider none      # descarga los ~700 MB de modelos
 
 # 3. Extras de este repo
-git clone https://github.com/linnoff88-dev/crunchlog && bash crunchlog/linux/instalar-extras-linux.sh
+git clone https://github.com/linnoff88-dev/crunchlog && bash arckhe-crunchlog/linux/instalar-extras-linux.sh
 
 # 4. Comprobar
 crunchlog doctor
@@ -159,9 +159,9 @@ Salida real del `doctor` en Linux: las dos lêÂ­neas `[fail]` son solo de la
 [fail] platform: linux: CrunchLog records on Windows and macOS only
 [ok  ] python: Python 3.12.3
 [ok  ] sherpa-onnx: bundled onnxruntime not needed on this platform
-[ok  ] config: /home/<têÂº>/.config/crunchlog/config.toml
+[ok  ] config: /home/<têÂº>/.config/arckhe-crunchlog/config.toml
 [fail] devices: UnsupportedPlatform: CrunchLog records on Windows and macOS; this is linux
-[ok  ] models: /home/<têÂº>/.cache/crunchlog/models
+[ok  ] models: /home/<têÂº>/.cache/arckhe-crunchlog/models
 [ok  ] summary: provider none; on PATH: claude, codex
 [ok  ] ffmpeg: /usr/bin/ffmpeg
 [ok  ] asr speed: 27.6x realtime (a 1-hour call takes about 2 min)
@@ -267,7 +267,7 @@ crunchlog rerender <grabaciêÂ³n>                                      # reh
 El resumen no usa API de pago: CrunchLog llama a **tu CLI con sesiêÂ³n iniciada** (`claude -p ...` o `codex`) con herramientas, MCP y comandos desactivados, es decir, sale de tu suscripciêÂ³n.
 
 ```toml
-# ~/.config/crunchlog/config.toml
+# ~/.config/arckhe-crunchlog/config.toml
 [summary]
 provider = "claude"        # none | claude | codex | auto
 claude_model = "opus"      # opus | sonnet | haiku
@@ -315,7 +315,7 @@ crunchlog prep "acme"                     # reêÂºne las notas de los êÂ
 crunchlog prep "acme" --calendar "Jue 14h, Ana y Bruno" --dry-run
 ```
 
-Genera `<notas>/AAAA-MM-DD-acme-cheatsheet.md` con êÂ­tems de acciêÂ³n abiertos, decisiones anteriores, preguntas abiertas y de 3 a 5 preguntas guêÂ­a `(qN)`. No llama a ningêÂºn modelo. Con `[prep] enabled = true`, cuando la prêÂ³xima nota de Acme queda lista, **marca solo** las preguntas que fueron respondidas. Los enlaces por cliente quedan en `~/.config/crunchlog/links/acme.md`.
+Genera `<notas>/AAAA-MM-DD-acme-cheatsheet.md` con êÂ­tems de acciêÂ³n abiertos, decisiones anteriores, preguntas abiertas y de 3 a 5 preguntas guêÂ­a `(qN)`. No llama a ningêÂºn modelo. Con `[prep] enabled = true`, cuando la prêÂ³xima nota de Acme queda lista, **marca solo** las preguntas que fueron respondidas. Los enlaces por cliente quedan en `~/.config/arckhe-crunchlog/links/acme.md`.
 
 ## 12. MCP: preguntar por las reuniones dentro de Claude Code
 
@@ -384,13 +384,13 @@ Linux (de este repo): `crunchlog-linux demo | start | stop | toggle | status | d
 
 ## 16. ConfiguraciêÂ³n
 
-Archivo: `~/.config/crunchlog/config.toml` (o `$CRUNCHLOG_CONFIG`, o `--config`). Los campos principales:
+Archivo: `~/.config/arckhe-crunchlog/config.toml` (o `$CRUNCHLOG_CONFIG`, o `--config`). Los campos principales:
 
 ```toml
 [paths]
 recordings = "~/CrunchLog/recordings"
 notes = "~/CrunchLog/notes"          # puede ser una carpeta dentro de la bêÂ³veda de Obsidian
-models = "~/.cache/crunchlog/models"
+models = "~/.cache/arckhe-crunchlog/models"
 
 [audio]
 far_device = ""                      # vacêÂ­o = predeterminado del sistema
@@ -414,11 +414,11 @@ margin_db = 3.0                      # sêÂºbelo si tu mic capta mucho eco d
 
 [cleanup]
 fillers = ["um", "umm", "uhm", "uh", "uhh"]
-glossary = "~/.config/crunchlog/glossary.txt"   # "Quillery => Quillory", uno por lêÂ­nea
+glossary = "~/.config/arckhe-crunchlog/glossary.txt"   # "Quillery => Quillory", uno por lêÂ­nea
 
 [summary]
 provider = "none"                    # none | claude | codex | auto
-template = "~/.config/crunchlog/summary-prompt.md"
+template = "~/.config/arckhe-crunchlog/summary-prompt.md"
 
 [dashboard]
 port = 47431

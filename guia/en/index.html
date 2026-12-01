@@ -243,7 +243,7 @@
 
   <div class="step"><div class="b">7</div><div>
     <h3>Summary and questions with Claude or Codex</h3>
-    <p>In <code>~/.config/crunchlog/config.toml</code>, change the provider. CrunchLog calls <code>claude -p</code> (or <code>codex</code>) with tools and MCP turned off, and this comes out of your subscription. Measured: demo summary in 10.3 s.</p>
+    <p>In <code>~/.config/arckhe-crunchlog/config.toml</code>, change the provider. CrunchLog calls <code>claude -p</code> (or <code>codex</code>) with tools and MCP turned off, and this comes out of your subscription. Measured: demo summary in 10.3 s.</p>
 <pre><span class="c"># config.toml</span>
 [summary]
 provider = <span class="s">"claude"</span>        <span class="c"># none | claude | codex | auto</span>
@@ -311,7 +311,7 @@ api_key = <span class="s">"..."</span>     <span class="c"># your key</span></pr
 
 <span class="c"># 2. extras from this repository: Piper + 3 voices (~190 MB) + crunchlog-linux in ~/.local/bin</span>
 <span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/crunchlog</span>
-<span class="k">bash</span> crunchlog/linux/instalar-extras-linux.sh
+<span class="k">bash</span> arckhe-crunchlog/linux/instalar-extras-linux.sh
 
 <span class="c"># 3. use it</span>
 <span class="k">crunchlog-linux demo</span>
@@ -342,7 +342,7 @@ CRUNCHLOG_FAR_TARGET=&lt;sink&gt; CRUNCHLOG_MIC_TARGET=&lt;source&gt; <span clas
   <div class="phase"><div class="tag">macOS</div><div class="d"><strong>Far track silent</strong><span>The "Screen &amp; System Audio Recording" permission is missing for crunchlog-audio. Grant it and record again. If Gatekeeper blocks the helper, run xattr -cr . only in the zip folder.</span></div></div>
   <div class="phase"><div class="tag">Windows</div><div class="d"><strong>Processing fails, recording works</strong><span>The doctor shows "bundled onnxruntime missing". Run uv tool install --python 3.12 --reinstall ".[mcp]" in the zip folder, with the tray and the dashboard closed (otherwise you get Access is denied).</span></div></div>
   <div class="phase"><div class="tag">Speakers</div><div class="d"><strong>Two people became one</strong><span>Reprocess giving the total: crunchlog process &lt;folder&gt; --speakers N (N counts you).</span></div></div>
-  <div class="phase"><div class="tag">Names</div><div class="d"><strong>Same wrong name every time</strong><span>Use the glossary ~/.config/crunchlog/glossary.txt, one "wrong =&gt; right" line each. In the demo, "Quillory" came out as "Quillery".</span></div></div>
+  <div class="phase"><div class="tag">Names</div><div class="d"><strong>Same wrong name every time</strong><span>Use the glossary ~/.config/arckhe-crunchlog/glossary.txt, one "wrong =&gt; right" line each. In the demo, "Quillory" came out as "Quillery".</span></div></div>
   <div class="phase"><div class="tag">Linux</div><div class="d"><strong>Far or mic empty</strong><span>Run crunchlog-linux devices. If the sound goes out through another card, use CRUNCHLOG_FAR_TARGET. In a remote session (RDP) the input has no microphone; use a real input with CRUNCHLOG_MIC_TARGET.</span></div></div>
   <div class="phase"><div class="tag">Update</div><div class="d"><strong>New version</strong><span>Download the new zip into the Downloads folder and click Update CrunchLog (tray) or Update now (Doctor), or run crunchlog update. Config, recordings and notes stay. To uninstall: uv tool uninstall crunchlog.</span></div></div>
 </div></section>

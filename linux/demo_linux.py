@@ -7,11 +7,11 @@ alterado; o `run` do módulo de demo recebe um `tts_factory` diferente antes de 
 os comandos.
 
 Uso (com o python do ambiente do CrunchLog):
-    "$(uv tool dir)/crunchlog/bin/python" linux/demo_linux.py [opções do crunchlog demo]
+    "$(uv tool dir)/arckhe-crunchlog/bin/python" linux/demo_linux.py [opções do crunchlog demo]
 
 Variáveis:
     PIPER_BIN          executável do Piper (padrêo: `piper` no PATH)
-    PIPER_VOICES_DIR   pasta com os .onnx das vozes (padrêo: ~/.cache/crunchlog/piper-voices)
+    PIPER_VOICES_DIR   pasta com os .onnx das vozes (padrêo: ~/.cache/arckhe-crunchlog/piper-voices)
 """
 
 from __future__ import annotations
@@ -30,7 +30,7 @@ import numpy as np
 from crunchlog import cli
 from crunchlog.features import demo
 
-VOICES_DIR = Path(os.environ.get("PIPER_VOICES_DIR", "~/.cache/crunchlog/piper-voices")).expanduser()
+VOICES_DIR = Path(os.environ.get("PIPER_VOICES_DIR", "~/.cache/arckhe-crunchlog/piper-voices")).expanduser()
 PIPER = os.environ.get("PIPER_BIN") or shutil.which("piper") or "piper"
 
 #: Gênero de cada voz Piper que baixamos (o demo pede Me=male, Dana=female, Lee=male).
