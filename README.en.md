@@ -1,12 +1,12 @@
 # CrunchLog: complete user guide (Windows, macOS and Linux)
 
-[![CrunchLog: local meetings](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/
+[![CrunchLog: local meetings](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-crunchlog/
 
 **ðŸ‡§ðŸ‡· [Português](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [Espaê±ol](README.es.md)**
 
 ## ðŸ“– User guide
 
-Complete guide (landing + step by step): **https://linnoff88-dev.github.io/
+Complete guide (landing + step by step): **https://linnoff88-dev.github.io/arckhe-crunchlog/
 
 **CrunchLog** records meetings and generates Markdown notes **without leaving your machine**. You press a key when the call starts and again when it ends. A few seconds later a note appears with every line attributed to a speaker ("Me" is you, "Speaker 2", "Speaker 3"... are the others). No bot joins the call, and you need no account and no API key.
 
@@ -147,7 +147,7 @@ crunchlog --version          # crunchlog 2.0.0a1 (build 1daf268 of 2026-10-04)
 crunchlog setup --yes --provider none      # downloads the ~700 MB of models
 
 # 3. Extras from this repo
-git clone https://github.com/linnoff88-dev/crunchlog && bash arckhe-crunchlog/linux/instalar-extras-linux.sh
+git clone https://github.com/linnoff88-dev/arckhe-crunchlog && bash arckhe-crunchlog/linux/instalar-extras-linux.sh
 
 # 4. Check
 crunchlog doctor
