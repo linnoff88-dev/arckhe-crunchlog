@@ -450,7 +450,7 @@ Os problemas de macOS estêÂ£o detalhados em `docs/mac-helper.md` dentro do 
 O **CrunchLog** êÂ© êÂ© 2026 Christian Landsteiner, sob a **CrunchLog Evaluation Licence**. Ela permite baixar, instalar e usar nas suas mêÂ¡quinas para uso pessoal e avaliaêÂ§êÂ£o, alêÂ©m de ler e modificar o cêÂ³digo para isso. Ela **proêÂ­be** redistribuir (inclusive em repositêÂ³rio pêÂºblico), vender ou oferecer como serviêÂ§o, e remover o crêÂ©dito ao Claude OS de Jack Roberts.
 Por isso este repositêÂ³rio **nêÂ£o** contêÂ©m o zip, o cêÂ³digo nem os vêÂ­deos do autor. Contato para outros usos: o e-mail que estêÂ¡ no `LICENSE` dentro do zip.
 
-O conteêÂºdo deste repositêÂ³rio (este guia, o guia em `guia/` e os scripts em `linux/`) êÂ© do ARCKHê. Os scripts de `linux/` sêÂ³ funcionam com um CrunchLog que vocêÂª mesmo baixou e instalou.
+O conteêÂºdo deste repositêÂ³rio (este guia, o guia em `guia/` e os scripts em `linux/`) êÂ© do ARCKHÉ. Os scripts de `linux/` sêÂ³ funcionam com um CrunchLog que vocêÂª mesmo baixou e instalou.
 
 ---
 
