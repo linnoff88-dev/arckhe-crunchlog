@@ -1,6 +1,6 @@
 # CrunchLog: complete user guide (Windows, macOS and Linux)
 
-[![CrunchLog: local meetings](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-crunchlog/
+[![CrunchLog: local meetings](https://linnoff88-dev.github.io/arckhe-crunchlog/guia/)](https://linnoff88-dev.github.io/arckhe-crunchlog/
 
 **ðŸ‡§ðŸ‡· [Português](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [Espaê±ol](README.es.md)**
 
