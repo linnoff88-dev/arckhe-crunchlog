@@ -1,12 +1,12 @@
 # CrunchLog: guía completa de uso (Windows, macOS y Linux)
 
-[![CrunchLog: reuniones locales](guia/assets/banner-es.jpg)](https://inematds.github.io/crunchlog/guia/es/)
+[![CrunchLog: reuniones locales](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-crunchlog/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://inematds.github.io/crunchlog/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-crunchlog/guia/es/**
 
 **CrunchLog** graba reuniones y genera notas en Markdown **sin salir de tu equipo**. Pulsas una tecla cuando empieza la llamada y otra vez cuando termina. Unos segundos después aparece una nota con cada intervención marcada por persona ("Me" eres tú, "Speaker 2", "Speaker 3"... son los demás). No entra ningún bot en la llamada, no necesita cuenta ni clave de API.
 
