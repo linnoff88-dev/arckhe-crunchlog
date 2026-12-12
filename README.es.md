@@ -1,6 +1,6 @@
 # CrunchLog: guía completa de uso (Windows, macOS y Linux)
 
-[![CrunchLog: reuniones locales](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-crunchlog/guia/es/)
+[![CrunchLog: reuniones locales](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-crunchlog/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -147,7 +147,7 @@ crunchlog --version          # crunchlog 2.0.0a1 (build 1daf268 of 2026-10-04)
 crunchlog setup --yes --provider none      # descarga los ~700 MB de modelos
 
 # 3. Extras de este repo
-git clone https://github.com/inematds/crunchlog && bash crunchlog/linux/instalar-extras-linux.sh
+git clone https://github.com/linnoff88-dev/arckhe-crunchlog && bash crunchlog/linux/instalar-extras-linux.sh
 
 # 4. Comprobar
 crunchlog doctor
@@ -159,9 +159,9 @@ Salida real del `doctor` en Linux: las dos líneas `[fail]` son solo de la graba
 [fail] platform: linux: CrunchLog records on Windows and macOS only
 [ok  ] python: Python 3.12.3
 [ok  ] sherpa-onnx: bundled onnxruntime not needed on this platform
-[ok  ] config: /home/<tú>/.config/crunchlog/config.toml
+[ok  ] config: /home/<tú>/.config/arckhe-crunchlog/config.toml
 [fail] devices: UnsupportedPlatform: CrunchLog records on Windows and macOS; this is linux
-[ok  ] models: /home/<tú>/.cache/crunchlog/models
+[ok  ] models: /home/<tú>/.cache/arckhe-crunchlog/models
 [ok  ] summary: provider none; on PATH: claude, codex
 [ok  ] ffmpeg: /usr/bin/ffmpeg
 [ok  ] asr speed: 27.6x realtime (a 1-hour call takes about 2 min)
@@ -267,7 +267,7 @@ crunchlog rerender <grabación>                                      # rehace la
 El resumen no usa API de pago: CrunchLog llama a **tu CLI con sesión iniciada** (`claude -p ...` o `codex`) con herramientas, MCP y comandos desactivados, es decir, sale de tu suscripción.
 
 ```toml
-# ~/.config/crunchlog/config.toml
+# ~/.config/arckhe-crunchlog/config.toml
 [summary]
 provider = "claude"        # none | claude | codex | auto
 claude_model = "opus"      # opus | sonnet | haiku
@@ -315,7 +315,7 @@ crunchlog prep "acme"                     # reúne las notas de los últimos 90 
 crunchlog prep "acme" --calendar "Jue 14h, Ana y Bruno" --dry-run
 ```
 
-Genera `<notas>/AAAA-MM-DD-acme-cheatsheet.md` con ítems de acción abiertos, decisiones anteriores, preguntas abiertas y de 3 a 5 preguntas guía `(qN)`. No llama a ningún modelo. Con `[prep] enabled = true`, cuando la próxima nota de Acme queda lista, **marca solo** las preguntas que fueron respondidas. Los enlaces por cliente quedan en `~/.config/crunchlog/links/acme.md`.
+Genera `<notas>/AAAA-MM-DD-acme-cheatsheet.md` con ítems de acción abiertos, decisiones anteriores, preguntas abiertas y de 3 a 5 preguntas guía `(qN)`. No llama a ningún modelo. Con `[prep] enabled = true`, cuando la próxima nota de Acme queda lista, **marca solo** las preguntas que fueron respondidas. Los enlaces por cliente quedan en `~/.config/arckhe-crunchlog/links/acme.md`.
 
 ## 12. MCP: preguntar por las reuniones dentro de Claude Code
 
@@ -384,13 +384,13 @@ Linux (de este repo): `crunchlog-linux demo | start | stop | toggle | status | d
 
 ## 16. Configuración
 
-Archivo: `~/.config/crunchlog/config.toml` (o `$CRUNCHLOG_CONFIG`, o `--config`). Los campos principales:
+Archivo: `~/.config/arckhe-crunchlog/config.toml` (o `$CRUNCHLOG_CONFIG`, o `--config`). Los campos principales:
 
 ```toml
 [paths]
 recordings = "~/CrunchLog/recordings"
 notes = "~/CrunchLog/notes"          # puede ser una carpeta dentro de la bóveda de Obsidian
-models = "~/.cache/crunchlog/models"
+models = "~/.cache/arckhe-crunchlog/models"
 
 [audio]
 far_device = ""                      # vacío = predeterminado del sistema
@@ -414,11 +414,11 @@ margin_db = 3.0                      # súbelo si tu mic capta mucho eco de los 
 
 [cleanup]
 fillers = ["um", "umm", "uhm", "uh", "uhh"]
-glossary = "~/.config/crunchlog/glossary.txt"   # "Quillery => Quillory", uno por línea
+glossary = "~/.config/arckhe-crunchlog/glossary.txt"   # "Quillery => Quillory", uno por línea
 
 [summary]
 provider = "none"                    # none | claude | codex | auto
-template = "~/.config/crunchlog/summary-prompt.md"
+template = "~/.config/arckhe-crunchlog/summary-prompt.md"
 
 [dashboard]
 port = 47431
